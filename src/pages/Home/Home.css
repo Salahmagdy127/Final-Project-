@@ -1,0 +1,444 @@
+/* HERO SECTION */
+.hero-wrapper{
+background: linear-gradient(135deg,#2563eb,#9333ea) ;
+padding-top: 90px; ;
+padding-bottom:80px;
+text-align:center;
+
+}
+
+.hero-badge{
+background:rgba(255,255,255,0.15);
+padding:12px 24px;
+border-radius:25px;
+font-size:22px;
+margin-bottom:15px;
+display:inline-block;
+}
+
+.hero{
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+color:white;
+margin-bottom:40px;
+
+}
+
+
+
+
+.hero-title{
+font-size:48px;
+margin-bottom:15px;
+}
+
+
+.hero-subtitle{
+font-size:32px;
+margin-bottom:20px;
+color: rgb(255, 255, 0);
+}
+
+.hero-text{
+max-width:600px;
+margin-bottom:30px;
+opacity:.9;
+}
+
+.hero-title{
+animation:fadeUp .8s ease;
+}
+
+.hero-subtitle{
+animation:fadeUp 1s ease;
+}
+
+.hero-text{
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+.hero-buttons{
+display:flex;
+gap:15px;
+}
+
+.donate-btn{
+background:#ef4444;
+border:none;
+padding:12px 28px;
+border-radius:10px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.donate-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+
+.campaign-btn{
+background:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+color:#333;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+
+}
+.campaign-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 25px rgba(0,0,0,0.2);
+
+}
+
+/* STATISTICS */
+
+.stats{
+
+  display: flex;
+  justify-content: center;
+  gap:20px;
+  margin-top: 90px;
+  flex-wrap: wrap; 
+  
+}
+
+
+.stat-card{
+  background-color: rgba(255, 255, 255, 0.101) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 20px; /* توحيد الـ padding */
+  border-radius: 12px;
+  transition: .3s
+  
+  
+}
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h2{
+color: white;
+  font-size: 32px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+
+.stat-card p{
+color: white;
+  font-size: 16px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+
+
+
+/* HELP SECTION */
+
+.help-section {
+  padding: 50px 15px;
+  text-align: center;
+  background: #ffffff; /* خلفية بيضاء سادة عشان الكروت تنطق */
+  direction: rtl; /* عشان التنسيق العربي */
+}
+
+.help-title {
+  font-size: 34px;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.help-text {
+  color: #666;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+
+.help-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* الكارت الأساسي */
+.help-card {
+  width: 300px;
+  padding: 50px 15px;
+  border-radius: 24px;
+  transition: 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.help-card h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.help-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  height: 45px; /* لتوحيد الارتفاع */
+}
+
+/* Icon Wrapper */
+.icon-wrapper {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* قائمة المميزات */
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: right;
+  width: 100%;
+}
+
+.features-list li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+}
+
+.check-icon {
+  font-size: 16px;
+}
+
+/* ألوان الكروت الخاصة بكل فئة */
+/* 1. المتطوع (أزرق) */
+.volunteer { background-color: #eef4ff; }
+.volunteer .icon-wrapper { background: #2563eb; }
+.volunteer .check-icon { color: #2563eb; }
+.volunteer button { background: #2563eb; }
+
+/* 2. المتبرع (أحمر) */
+.donor { background-color: #fff1f1; }
+.donor .icon-wrapper { background: #ef4444; }
+.donor .check-icon { color: #ef4444; }
+.donor button { background: #ef4444; }
+
+/* 3. المستفيد (أخضر) */
+.beneficiary { background-color: #f0fdf4; }
+.beneficiary .icon-wrapper { background: #22c55e; }
+.beneficiary .check-icon { color: #22c55e; }
+.beneficiary button { background: #22c55e; }
+
+/* 4. الجمعية (بنفسجي) */
+.charity { background-color: #f5f3ff; }
+.charity .icon-wrapper { background: #8b5cf6; }
+.charity .check-icon { color: #8b5cf6; }
+.charity button { background: #8b5cf6; }
+
+/* Button Style */
+.help-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: auto; /* يخلي الزرار تحت دائماً */
+  transition: 0.3s;
+}
+
+.help-card button:hover {
+  opacity: 0.9;
+  transform: scale(1.07);
+}
+
+.help-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+/* WHY SECTION */
+
+.why-section{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+.why-title{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.why-text{
+color:#666;
+margin-bottom:50px;
+}
+
+.why-cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.why-card{
+width:260px;
+background:#f9fafb;
+padding:35px 25px;
+border-radius:14px;
+transition:0.3s;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.why-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.why-icon{
+font-size:40px;
+margin-bottom:15px;
+}
+/* CTA SECTION */
+
+.cta-section {
+  padding: 50px 20px;
+  /* التدرج اللوني المظبوط زي الصورة (أزرق لـ بنفسجي) */
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #d946ef 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  direction: rtl; /* عشان التنسيق العربي */
+}
+
+/* تنسيق النجمة */
+.cta-star-icon {
+  font-size: 40px;
+  color: #fbbf24; /* لون أصفر ذهبي */
+  margin-bottom: 20px;
+}
+
+.cta-content h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.cta-content p {
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 40px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* الزرار الأبيض (ابدأ رحلتك الآن) */
+.cta-white-btn {
+  background: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 12px;
+  color: #2563eb;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* الزرار الـ Outline (تعرف أكثر) */
+.cta-outline-btn {
+  background: transparent;
+  border: 1px solid white;
+  padding: 12px 30px;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-white-btn:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+}
+
+.cta-outline-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+
+
+
+.hero-title{
+animation:fadeUp 1s ease;
+}
+
+.hero-subtitle{
+animation:fadeUp 1.3s ease;
+}
+
+.hero-text{
+animation:fadeUp 1.6s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}

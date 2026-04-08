@@ -1,0 +1,19 @@
+
+.layout {
+    display: flex;
+    flex-direction: column;
+  min-height: 100vh; /* طول الشاشة */
+}
+
+header {
+  flex-shrink: 0; /* ما يصغرش */
+}
+
+main {
+  flex: 1; 
+padding-top: 80px;
+}
+
+footer {
+  flex-shrink: 0;
+}

@@ -1,0 +1,123 @@
+/* NAVBAR */
+.navbar {
+position: fixed; /* خليه fixed عشان يفضل ثابت فوق */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 1000;
+    /* اللون ده هينقذ الديزاين في الصفحات البيضاء */
+    background: linear-gradient(135deg,#2563eb,#9333ea);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* CONTAINER */
+.nav-container {
+max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.logo-text h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.logo-text span {
+    font-size: 12px;
+    opacity: .8;
+}
+
+/* NAV LINKS */
+.nav-links {
+display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.05); /* شفافية بسيطة جوه المستطيل */
+    border-radius: 12px;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li a {
+text-decoration: none;
+    color: #e2e8f0; /* لون فاتح باين على الخلفية الغامقة */
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.nav-links li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* التنسيق الخاص باللينك النشط */
+.nav-links li a.active {
+    background: white;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* BUTTONS */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.login-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn {
+    background: white;
+    border: none;
+    color: #2563eb;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.start-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
